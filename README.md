@@ -111,8 +111,8 @@ Before building a production blockchain, you must handle:
 | Item | Value |
 |---|---|
 | Chain Name | Marobcoin Chain Lab |
-| Chain ID | `marobchain-local-1` |
-| Binary Name | `bemcoind` |
+| Chain ID | `marobcoin-devnet-1` |
+| Binary Name | `marobcoind` |
 | Native Token | MRB |
 | Base Denom | `umrb` |
 | Address Prefix | `mrb` |
